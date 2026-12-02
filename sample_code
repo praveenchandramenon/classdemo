@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-void main() => runApp(new HelloWorldApp());
+void main() => runApp1(new HelloWorldApp());
 
 class HelloWorldApp extends StatelessWidget {
   @override
